@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databasesalidate",
+        "uuid": 3336949,
+        "checksum": "421u1h"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
